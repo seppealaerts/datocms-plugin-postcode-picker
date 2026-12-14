@@ -253,13 +253,15 @@
           if (inIframe) {
             // Add style to hide documentation
             var style = document.createElement("style");
-            style.textContent = ".documentation { display: none !important; }";
+            style.textContent =
+              ".documentation { display: none !important; } body { background: transparent !important; }";
             document.head.appendChild(style);
           }
         } catch (e) {
           // If we can't check (cross-origin), assume we're in DatoCMS and hide it
           var style = document.createElement("style");
-          style.textContent = ".documentation { display: none !important; }";
+          style.textContent =
+              ".documentation { display: none !important; } body { background: transparent !important; }";
           document.head.appendChild(style);
         }
       })();
